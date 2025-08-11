@@ -1,0 +1,11 @@
+const motivationTexts = [
+      `Em um ambiente digital, as discussões e interações muitas vezes podem se tornar intensas e, em alguns casos, prejudiciais. Ter um espaço seguro é fundamental para que as pessoas se sintam confortáveis para expressar suas opiniões sem medo de retaliação, discriminação ou assédio. Isso envolve criar um ambiente onde a privacidade dos indivíduos seja respeitada, as informações pessoais sejam protegidas e os participantes possam interagir de maneira construtiva. A segurança online também garante que os usuários possam debater ideias livremente, promovendo um intercâmbio saudável de pensamentos e perspectivas, sem que esses debates sejam corrompidos por ataques pessoais ou comportamentos tóxicos.`,
+      "Acreditamos que o respeito é a base de toda boa conversa. Por isso, incentivamos interações saudáveis, onde diferentes pontos de vista possam coexistir com empatia, educação e escuta ativa. Nosso espaço é construído para valorizar o diálogo, a troca de ideias e o aprendizado coletivo sempre com respeito às pessoas por trás das palavras.",
+      "Nosso compromisso é manter este espaço limpo, justo e seguro para todos. Isso significa agir de forma firme contra comportamentos tóxicos, como ofensas, preconceito, assédio ou qualquer forma de violência verbal. Defendemos a integridade da comunidade com diretrizes claras e ações consistentes, porque sabemos que um ambiente saudável depende do cuidado de todos.",
+      "A tecnologia pode e deve ser usada a favor de boas experiências online. Por isso, usamos soluções de Inteligência Artificial para auxiliar na moderação de conteúdo, identificando automaticamente comportamentos impróprios e mantendo o espaço organizado e acolhedor. A IA nos ajuda a agir com mais rapidez e precisão, sem perder de vista o bom senso e a justiça.",
+      "Queremos que cada pessoa que chegue aqui sinta que pode se expressar sem medo. Construímos este espaço com base na escuta, na inclusão e no cuidado com o outro. Valorizamos histórias, opiniões e vivências desde que compartilhadas com respeito. Aqui, você tem voz. E nós estamos prontos para ouvir."
+    ];
+
+    function showMotivation(index) {
+      document.getElementById('motivationBox').innerText = motivationTexts[index];
+    }

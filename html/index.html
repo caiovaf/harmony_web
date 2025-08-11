@@ -1,0 +1,114 @@
+
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+
+<head>
+
+  <meta charset="UTF-8" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <title>Harmony</title>
+
+  <link rel="stylesheet" href="../css/styles.css" />
+</head>
+
+<body>
+
+  <header>
+
+    <div class="logo-area">
+      <img src="../img/logo.png" alt="Logo Harmony" class="logo" />
+      <span class="brand-name">Harmony</span>
+    </div>
+
+
+    <div class="search-area">
+      <input type="text" id="searchInput" placeholder="Buscar..." class="search-input" />
+    </div>
+
+
+    <div class="user-area">
+      <button class="login-button">Login</button>
+      <button class="register-button">Registrar</button>
+      <div class="user-icon" id="userMenuBtn">👤</div>
+      <span id="logoutBtn" style="display:none; cursor:pointer;" title="Sair">🚪</span>
+      <div class="user-dropdown" id="userDropdown">
+        <a href="sobre.html">Sobre</a>
+        <a href="ajuda.html">Ajuda</a>
+        <a href="configuracoes.html">Configurações</a>
+      </div>
+    </div>
+  </header>
+
+
+  <aside class="sidebar">
+    <button class="menu-button">Início</button>
+    <button class="menu-button">Popular</button>
+    <div class="topics">
+      <h3>Assuntos</h3>
+      <button class="topic-button">Jogos</button>
+      <button class="topic-button">Tecnologia</button>
+      <button class="topic-button">Filmes e TV</button>
+    </div>
+  </aside>
+
+
+  <main class="content">
+    
+  </main>
+
+
+  <button id="openPostBtn" class="open-post-btn" style="display: none;">+ Criar Post</button>
+
+  
+  <div class="create-post-container" id="createPostContainer" style="display: none;">
+    <form class="create-post-form">
+      <span class="close-create-post" onclick="document.getElementById('createPostContainer').style.display='none'">×</span>
+      <h3>Criar Post</h3>
+      <label for="communitySelect">Comunidade:</label>
+      <select id="communitySelect">
+        <option value="jogos">Jogos</option>
+        <option value="tecnologia">Tecnologia</option>
+        <option value="filmes">Filmes e TV</option>
+      </select>
+      <label for="postTitle">Título*</label>
+      <input type="text" id="postTitle" required>
+      <label for="postBody">Corpo do Texto*</label>
+      <label for="postImage">Imagem (opcional):</label>
+
+      <input type="file" id="postImage" accept="image/*">
+      <textarea id="postBody" rows="5" required></textarea>
+      <button type="submit" class="submit-btn">Publicar</button>
+    </form>
+  </div>
+
+ 
+  <div class="modal-bg" id="loginModal">
+    <form class="modal-form" id="loginForm">
+      <span class="close-modal" onclick="document.getElementById('loginModal').style.display='none'">×</span>
+      <h2>Login</h2>
+      <input type="text" id="loginUsername" placeholder="Nome de usuário ou email" required />
+      <input type="password" id="loginPassword" placeholder="Senha" required />
+      <button type="submit" class="submit-btn">Entrar</button>
+    </form>
+  </div>
+
+  
+  <div class="modal-bg" id="registerModal">
+    <form class="modal-form" id="registerForm">
+      <span class="close-modal" onclick="document.getElementById('registerModal').style.display='none'">×</span>
+      <h2>Registrar</h2>
+      <input type="text" id="registerUsername" placeholder="Nome de usuário" required />
+      <input type="email" id="registerEmail" placeholder="Email" required />
+      <input type="password" id="registerPassword" placeholder="Senha" required />
+      <button type="submit" class="submit-btn">Criar Conta</button>
+    </form>
+  </div>
+
+  <script src="../js/script.js"></script>
+
+</body>
+
+</html>

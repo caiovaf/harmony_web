@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+
+<head>
+
+  <meta charset="UTF-8" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <title>Sobre - Harmony</title>
+
+  <link rel="stylesheet" href="../css/styles.css" />
+</head>
+
+<body class="sobre-page">
+
+  <header>
+
+    <div class="logo-area">
+      <img src="../img/logo.png" alt="Logo Harmony" class="logo" />
+      <span class="brand-name">Harmony</span>
+    </div>
+
+
+    <div class="search-area">
+      <input type="text" class="search-input" placeholder="Buscar..." disabled />
+    </div>
+
+
+    <div class="user-area">
+      <div class="user-icon">👤</div>
+    </div>
+  </header>
+
+
+  <div class="sobre-content">
+
+    <div class="about-header">
+      <h2>Sobre a Harmony</h2>
+    </div>
+    
+
+    <div class="about-content">
+      <img src="../img/logo.png" alt="Logo" class="about-logo" />
+      <p>
+        "Harmony" (Harmonia) representa a meta do projeto de estabelecer um ambiente virtual mais equilibrado e menos prejudicial. Implica em harmonia e uma comunidade que interage de forma eficiente, onde cada usuário interage com o ambiente que lhe é mais adequado. O nome é simples, tornando-o fácil de lembrar e agradável de dizer.
+      </p>
+    </div>
+
+
+    <div class="motivation-section">
+      <h3>Motivação por trás da Ideia</h3>
+      <div class="motivation-container">
+
+        <div class="motivation-buttons">
+          <button onclick="showMotivation(0)">💬 A necessidade de um espaço seguro para discussões online.</button>
+          <button onclick="showMotivation(1)">🗣  Promover interações respeitosas entre os usuários.</button>
+          <button onclick="showMotivation(2)">🚫 Combater a toxicidade e preservar a integridade da comunidade. </button>
+          <button onclick="showMotivation(3)">🤖 Utilizar IA para moderar conteúdo de forma eficaz. </button>
+          <button onclick="showMotivation(4)">🛡️ Criar um ambiente onde todos se sintam seguros e ouvidos. </button>
+        </div>
+
+        <div class="motivation-box" id="motivationBox"></div>
+      </div>
+    </div>
+
+    
+    <div style="text-align: center; margin-top: 40px;">
+
+      <a href="index.html" class="back-button">⬅ Voltar para o início</a>
+    </div>
+  </main>
+
+
+  
+  <script src="../js/sobre.js"></script>
+</body>
+</html>
